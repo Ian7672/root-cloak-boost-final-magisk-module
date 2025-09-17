@@ -1,0 +1,7 @@
+id=rootcloak_boost_final
+name=Root Cloak + SafetyNet Boost Final
+version=3.0
+versionCode=3
+author=Ian7672
+description=Hide root & mods from all banking/DRM apps automatically, OTA safe
+minMagisk=23000
