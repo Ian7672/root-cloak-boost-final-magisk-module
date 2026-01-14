@@ -1,0 +1,5 @@
+# SafetyNet Boost Props permanen
+ro.boot.verifiedbootstate=green
+ro.boot.vbmeta.digest=
+ro.build.selinux=1
+ro.boot.flash.locked=1
